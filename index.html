@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1 id="hd"></h1>
+    <p id="p1"></p>
+    <p id="p2"></p>
+    <p id="p3"></p>
+    <p id="p4"></p>
+    <p id="p5"></p>
+    <p id="p6"></p>
+
+    <script>
+        document.getElementById("hd").innerHTML = "Javascript Introduction";
+
+        document.getElementById("p1").innerHTML = "Yes";
+        // this is how to use comments in javascript!
+        
+        var a = 15;
+        var b = 20;
+        var added = a + b;
+        var subtracted = a - b;
+        var multiplied = a * b;
+        var divided = a / b;
+        document.getElementById("p2").innerHTML = added;
+        document.getElementById("p3").innerHTML = subtracted;
+        document.getElementById("p4").innerHTML = multiplied;
+        document.getElementById("p5").innerHTML = divided;
+        document.getElementById("p6").innerHTML = "The value of a is: " + a + " and the value of b is: " + b;
+    </script>
+</body>
+</html>
